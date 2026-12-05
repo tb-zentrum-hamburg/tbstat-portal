@@ -1,8 +1,8 @@
 # tbstat-portal
 
-Passwortgeschütztes Statistikportal des Tuberkulose-Zentrums Hamburg zur TB-Surveillance 2017–2025 (verschlüsselte Single-File-HTML-Seiten, AES-256-GCM).
+Passwortgeschütztes Statistikportal des Tuberkulose-Zentrums Hamburg zur TB-Surveillance 2000–2025 (Schwerpunkt 2017–2025) (verschlüsselte Single-File-HTML-Seiten, AES-256-GCM).
 
-**Aktuelle Version: v1.3** (04.12.2026)
+**Aktuelle Version: v1.7** (05.12.2026)
 
 ## Dateien
 
@@ -26,3 +26,4 @@ Passwortgeschütztes Statistikportal des Tuberkulose-Zentrums Hamburg zur TB-Sur
 - v1.4 (04.12.2026): Hauptorgan nach Klärung in der Akte bei zwei Fällen auf Lunge korrigiert (150/A/2021, 045/M/2025): Lunge 1.149 Fälle (77,4 %), Lymphknoten extrathorakal 115, Pleura 61 (Organdiagramm in `tbhhstat`). Versionsnummer auf den Anmeldeseiten auf 1.4.
 - v1.5 (04.12.2026): Nacherfassung eingearbeitet: Infektiosität der Lungen-TB 2019–2022 neu (111: 429, 112: 414, 128: 165; Basis 1.306), Pleura 62 (007/M/2019), Geburtsland 080/M/2022 Deutschland (Deutschland 2022: 24, Afghanistan 2022: 25). Hinweis: Abschnitt „Erkrankungszeit nach Einreise“ und Infektiosität bei Obdachlosen stehen weiter auf dem früheren Datenstand.
 - v1.6 (04.12.2026): Abschnitte „Screeningpotenzial bei eingewanderten Kindern“ (100 Kinder <15 J., 39 nicht in D geboren, Ukraine 7 Fälle), „Erkrankungszeit nach Einreise“ (n=723, Median 5 J., Mittelwert 9,5 J.) und Infektiosität bei Obdachlosen (111: 46,5 %, 112: 42,0 % der Lungen-TB 2019–2025) neu aus der bereinigten Excel berechnet; gelöschte Einreisejahre bei in Deutschland Geborenen berücksichtigt.
+- v1.7 (05.12.2026): Neuer Abschnitt „01b Langzeitverlauf 2000–2025“ in `tbhhstat` (dunkle und helle Fassung): Fälle, Inzidenz, Geschlecht, Altersgruppen und Organ für 2000–2016 ergänzt (Basis: `Statistik_2000-2025_neu_2_1_updated_anonym.xlsx`, Blatt „Verlauf 2000-2025“, 3.487 Fälle 2000–2016). Mit Hinweis, dass die Daten 2000–2016 nachträglich aus den digitalen Akten extrahiert sind, sowie zum Bruch 2016/2017, zu den Zensus-Brüchen der Bevölkerungszahlen und zum fehlenden Organ 2017. Die übrigen Abschnitte (2017–2025) sind unverändert. Versionsnummer auf den Anmeldeseiten aller zehn Dateien auf 1.7 angehoben, Verschlüsselung der beiden `tbhhstat`-Dateien mit neuem IV erneuert.
